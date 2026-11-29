@@ -4,7 +4,7 @@ import 'package:application_example/models/recurring_message_controller.dart';
 import 'package:application_example/widgets/twitch_command_formfield.dart';
 import 'package:application_example/widgets/twitch_message_formfield.dart';
 import 'package:application_example/widgets/twitch_recurring_message_formfield.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:logging/logging.dart';
 
 import 'package:twitch_manager/twitch_app.dart';

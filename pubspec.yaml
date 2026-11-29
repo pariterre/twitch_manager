@@ -9,17 +9,18 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  cupertino_icons: ^1.0.8
+  cupertino_icons: ^2.0.0
   http: ^1.2.2
   url_launcher: ^6.3.0
   web_socket_client: ^0.2.1
-  flutter_secure_storage: ^10.0.0-beta.4
+  flutter_secure_storage: ^11.2.0
   logging: ^1.2.0
   dart_jsonwebtoken: ^3.3.1
   intl: ^0.20.2
-  sqlite3: ^2.9.0
+  sqlite3: ^3.9.2
   shared_preferences: ^2.2.0
   uuid: ^4.6.0
+  material_ui: ^1.11.1
 
 dev_dependencies:
   flutter_test:

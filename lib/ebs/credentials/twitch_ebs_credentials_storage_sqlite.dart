@@ -25,7 +25,7 @@ class TwitchEbsCredentialsStorageSqlite extends TwitchEbsCredentialsStorage {
   @override
   Future<void> dispose() {
     if (_isConnected) {
-      _db.dispose();
+      _db.close();
       _isConnected = false;
     }
     return Future.value();
@@ -60,7 +60,7 @@ class TwitchEbsCredentialsStorageSqlite extends TwitchEbsCredentialsStorage {
         credentials.accessToken,
         credentials.refreshToken,
       ]);
-      stmt.dispose();
+      stmt.close();
       return Future.value(true);
     } catch (e) {
       _logger.severe('Failed to save Twitch EBS credentials: $e');
@@ -82,7 +82,7 @@ class TwitchEbsCredentialsStorageSqlite extends TwitchEbsCredentialsStorage {
         WHERE user_id = ?;
       ''');
       final result = stmt.select([userId]);
-      stmt.dispose();
+      stmt.close();
 
       if (result.isEmpty) return Future.value(null);
       return Future.value(TwitchEbsCredentials(

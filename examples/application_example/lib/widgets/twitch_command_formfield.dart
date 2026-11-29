@@ -1,5 +1,5 @@
 import 'package:application_example/models/command_controller.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class TwitchCommandFormField extends StatefulWidget {
   const TwitchCommandFormField({

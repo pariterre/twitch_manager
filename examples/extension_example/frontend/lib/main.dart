@@ -2,7 +2,7 @@ import 'package:common/common.dart';
 import 'package:common/communication.dart';
 import 'package:common/state.dart' as state;
 import 'package:extension_frontend/twitch_jwt_authenticator_mocked.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:twitch_manager/twitch_frontend.dart';
 
 const _useMocker = true;
@@ -14,9 +14,8 @@ void main() async {
       ebsUri: ConfigService.ebsUri,
     ),
     isTwitchUserIdRequired: ConfigService.userIdIsRequired,
-    mockedAuthenticatorInitializer: _useMocker
-        ? () => TwitchJwtAuthenticatorMocked()
-        : null,
+    mockedAuthenticatorInitializer:
+        _useMocker ? () => TwitchJwtAuthenticatorMocked() : null,
   );
 
   runApp(MainExtension(frontendManager: frontendManager));
@@ -118,9 +117,7 @@ class _MainExtensionState extends State<MainExtension> {
                         children: [
                           Text('Streamer is '),
                           if (widget
-                              .frontendManager
-                              .apiToEbs
-                              .isStreamerNotConnected)
+                              .frontendManager.apiToEbs.isStreamerNotConnected)
                             Text(
                               'not connected',
                               style: TextStyle(fontWeight: FontWeight.bold),

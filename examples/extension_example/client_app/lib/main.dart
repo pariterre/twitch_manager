@@ -1,7 +1,7 @@
 import 'package:common/common.dart';
 import 'package:common/state.dart' as state;
 import 'package:extension_client_app/twitch_app_ebs_manager.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:twitch_manager/twitch_app.dart';
 
 const _useMocker = true;
